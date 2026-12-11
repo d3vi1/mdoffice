@@ -1,5 +1,10 @@
 # mdoffice
 
+[![CI](https://github.com/d3vi1/mdoffice/actions/workflows/ci.yml/badge.svg)](https://github.com/d3vi1/mdoffice/actions/workflows/ci.yml)
+[![License: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue.svg)](LICENSE)
+[![GitHub stars](https://img.shields.io/github/stars/d3vi1/mdoffice?style=social)](https://github.com/d3vi1/mdoffice/stargazers)
+[![Sponsor](https://img.shields.io/badge/sponsor-%E2%9D%A4-ea4aaa?logo=githubsponsors)](https://github.com/sponsors/d3vi1)
+
 **Markdown + Mermaid → Word and PowerPoint, with native, editable diagrams that follow the document theme.**
 
 Write documentation and slides in plain Markdown, keep diagrams as Mermaid code, and get
@@ -8,6 +13,9 @@ selectable, editable, searchable, crisp at any zoom, and **coloured by the docum
 Change the theme in Word or PowerPoint and the diagrams repaint with it.
 
 ![The same diagrams in five themes](docs/images/themes.png)
+
+> ⭐ **If mdoffice is useful to you, please [star the repository](https://github.com/d3vi1/mdoffice/stargazers)**
+> and consider [sponsoring its development](https://github.com/sponsors/d3vi1). Both help a lot.
 
 - **Native DrawingML**, not pictures: a drawing canvas in Word, grouped shapes in PowerPoint,
   connectors glued to their shapes.
@@ -135,6 +143,8 @@ flowcharts 97/108, sequence 24/37, git graphs 31/35.
 Apache-2.0, see [LICENSE](LICENSE) and [NOTICE](NOTICE). The gallery examples come from the
 Mermaid documentation (MIT). Pandoc is GPL and is not bundled.
 
-## Sponsor
+## Support the project
 
-If mdoffice is useful to you, please consider [sponsoring its development](SPONSOR.md).
+- ⭐ **Star** [d3vi1/mdoffice](https://github.com/d3vi1/mdoffice) so more people find it.
+- 💖 **Sponsor** on [GitHub Sponsors](https://github.com/sponsors/d3vi1); see [SPONSOR.md](SPONSOR.md) for what it funds.
+- 🐛 Report diagrams that render badly and send pull requests ([CONTRIBUTING.md](CONTRIBUTING.md)).

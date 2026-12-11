@@ -15,7 +15,7 @@ screenshots of diagrams into Word or PowerPoint, please consider sponsoring:
 
 ## Other ways to help
 
-- Star the repository and tell others about it.
+- ⭐ [Star the repository](https://github.com/d3vi1/mdoffice/stargazers) and tell others about it.
 - Report diagrams that render badly: attach the Mermaid source and the generated file.
 - Send pull requests (see [CONTRIBUTING.md](CONTRIBUTING.md)).
 
