@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mdoffice"
+version = "0.1.0"
+description = "Markdown + Mermaid to Word and PowerPoint, with native, editable, theme-coloured diagrams"
+readme = "README.md"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+requires-python = ">=3.11"
+authors = [{ name = "Răzvan Corneliu C.R. Vilt" }]
+keywords = ["markdown", "mermaid", "docx", "pptx", "ooxml", "drawingml", "word", "powerpoint", "pandoc", "diagrams"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business :: Office Suites",
+  "Topic :: Text Processing :: Markup :: Markdown",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/d3vi1/mdoffice"
+Issues = "https://github.com/d3vi1/mdoffice/issues"
+Funding = "https://github.com/sponsors/d3vi1"
+
+[project.scripts]
+mdoffice = "mdoffice.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

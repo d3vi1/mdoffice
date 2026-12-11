@@ -1,0 +1,25 @@
+# Example mdoffice.toml. Every key is optional; paths are relative to this file.
+locale = "en"                         # "en" or "ro": captions, contents title, notes markers
+# reference_docx = "templates/company.dotx"
+# reference_pptx = "templates/company.potx"
+# theme = "themes/fjord.xml"          # colour scheme from a .thmx/.docx/.pptx/.potx or theme XML
+theme_fonts = false                   # also take the theme's font scheme
+mono_font = "Consolas"
+front_matter = true                   # title page + table of contents in Word
+heading1_page_break = true
+captions = true
+landscape_tables = true               # wide tables get a landscape section
+adapt_contrast = true                 # switch label ink for readability on the theme palette
+mmdc = true                           # use Mermaid CLI as PNG fallback for unsupported diagrams
+
+[pptx]
+subtitle = ""
+body_size = 18.0
+code_size = 12.0
+max_shrink = 0.20                     # shrink text up to 20% before splitting a slide
+diagram_max_scale = 2.2
+# content_area = [54, 104.4, 619.2, 285.6]   # x, y, w, h in points; default: from the template
+# notes_markers = ["Speaker notes:"]         # blockquotes starting with these go to the notes
+
+# [pptx.layouts]                      # map logical layouts to your template's layout names
+# "Title and Content" = "Content"
