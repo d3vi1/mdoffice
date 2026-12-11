@@ -87,11 +87,12 @@ def to_svg(scene: Scene, theme: Theme | None = None, zoom: float = 2.0) -> str:
                 tx = {"l": it.x + t.inset, "ctr": it.x + it.w / 2, "r": it.x + it.w - t.inset}[t.align]
                 anchor = {"l": "start", "ctr": "middle", "r": "end"}[t.align]
                 family = "Menlo, Consolas, monospace" if t.mono else sans
+                bold, italic = ' font-weight="bold"', ' font-style="italic"'
                 for i, ln in enumerate(t.lines):
                     body.append(
                         f'<text x="{tx:.2f}" y="{top + lh * (i + .78):.2f}" font-size="{t.size}" text-anchor="{anchor}" '
                         f'font-family="{family}" fill="{css(t.color, pal)}"'
-                        f'{" font-weight=\"bold\"" if t.bold else ""}{" font-style=\"italic\"" if t.italic else ""}>'
+                        f'{bold if t.bold else ""}{italic if t.italic else ""}>'
                         f'{escape(ln)}</text>')
         elif isinstance(it, (Line, Path)):
             col = css(it.color, pal)
